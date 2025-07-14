@@ -1,0 +1,459 @@
+.container {
+    max-width: 1280px;
+}
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body {
+  font-family: "Roboto", sans-serif;;
+}
+.nav-btn{
+    background: #FFD2A4;
+    padding: 20px 48px;
+    font-size: 16px;
+    line-height: 16px;
+    color: #1C1D28;
+    border-radius: 12px;
+}
+ .nav-btn:hover {
+    background: #FFD2A4;
+}
+.title{
+    text-align: center;
+
+}
+.title h4 {
+    font-size: 16px;
+    font-weight: 400;
+    color: black;
+    text-transform: uppercase;
+
+}
+.title h2 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 64px;
+    color: black;
+    text-transform: uppercase;
+    letter-spacing: -1%;
+    margin-top: 16px;
+
+}
+/* --------------navbar start--------------- */
+header nav {
+    background:#0D0D0D ;
+}
+header nav .navbar-brand {
+    margin-right: 128px;
+}
+header nav .navbar-nav {
+gap: 48px;
+}
+header nav .nav-link {
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+}
+header nav .nav-link:hover {
+    color: white;
+}
+
+/* --------------navbar end --------------- */
+/* ---------------banner start-------------- */
+
+#banner {
+    background:url("../img/Image.jpg") no-repeat center;
+    background-size: cover;
+    
+
+}
+#banner .banner_text_area {
+    padding: 128px 0;
+}
+#banner .banner_text_area h5 {
+    font-size: 16px;
+    font-weight: 700;
+    color: white;
+    text-transform: uppercase;
+}
+#banner .banner_text_area h1 {
+    font-size: 64px;
+    font-weight: 700;
+    line-height:82px;
+    color: white;
+    text-transform: uppercase;
+    max-width: 592px;
+    margin-bottom:32px ;
+}
+#banner .banner_text_area p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height:24px;
+    color: white;
+    max-width: 308px;
+    margin-top:64px ;
+    position: relative;
+    margin-left: 30px;
+}
+
+#banner .banner_text_area p::before {
+    content: "";
+    width: 18px;
+    height: 3px;
+    background:#FFD2A4 ;
+    position: absolute;
+    top: 10px;
+    left: -30px;
+
+}
+
+
+
+
+
+/* ---------------banner end-------------- */
+/* -----------------relevant start---------- */
+#relevant {
+
+    margin-top: 128px;
+    margin-bottom: 100px;
+
+}
+#relevant .item {
+    background: #FFF5EB;
+    max-width: 411px;
+    padding: 80px;
+    border-bottom: 16px solid #FFD2A4;
+
+
+}
+#relevant .item h2 {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 64px;
+    letter-spacing: -1%;
+    color: black;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+#relevant .item p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: black;
+    margin-bottom: 8px;
+}
+#relevant .relevant_item_main {
+    margin-top: 48px;
+    
+
+}
+
+
+
+
+/* -----------------relevant end---------- */
+/* ------------------compassion satrt------ */
+#compassion {
+    margin-top: 128px;
+    
+}
+#compassion .title p {
+    max-width: 846px;
+    margin: 32px auto 0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+
+}
+#compassion .compassion_area{
+
+    max-width: 1024px;
+    margin: 0 auto;
+}
+.compassion_wrapper {
+    display: flex;
+    align-items: start;
+    gap: 24px;
+
+}
+.compassionimg {
+    margin-top: 48px;
+
+}
+#compassion .text_wrapper{
+    margin-top: 64px;
+   
+}
+#compassion .text_wrapper h4 {
+    font-size: 16px;
+    color: black;
+}
+#compassion .text_wrapper a {
+    line-height: 16px;
+    color:#161722;
+}
+
+
+
+
+/* ------------------compassion end------ */
+/* -------------------benefit part start------------ */
+#benefit{
+
+    margin: 128px 0;
+}
+#benefit .item {
+    width: 100%;
+    height: 384px;
+    background: url(../img/benefits\ 1.png);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    padding: 32px;
+    overflow: hidden;
+}
+#benefit .item p{
+ transition: .4s ease-in-out;
+ margin-bottom: -100px;
+
+
+}
+#benefit .item:hover p {
+     transition: .4s ease-in-out;
+     margin-bottom: 0px;
+
+
+}
+#benefit .one{
+    background: url("../img/benefits\ 2.png");
+}
+#benefit .two{
+    background: url("../img/benefits3.png");
+}#benefit .three{
+    background: url("../img/benefits\ 4.png");
+}
+
+
+
+/* -------------------benefit part end------------ */
+/* --------------------join us start -------------------- */
+
+#join .join_wrpeer {
+
+    display: flex;
+    margin-top: 64px;
+}
+#join h5{
+
+    text-align: center;
+    font-size: 16px;
+    color: black;
+}
+#join h2 {
+    text-align: center;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 64px;
+    letter-spacing: -1%;
+    color: black;
+    text-transform: uppercase;
+}
+  
+#join .join_wrpeer  .right {
+    width:35%;
+    height: auto;
+    background: #FFF5EB;
+}
+#join .join_wrpeer .left{
+     width: 65%;
+    background: url(../img/next.jpg)
+}
+#join .right .join_text{
+    padding-top:61px;
+    padding-left: 89px;
+    padding-right: 90px;
+}
+#join .join_wrpeer  .right h6 {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 8%;
+    color: #A54E2B;
+}
+#join .join_wrpeer  .right h4 {
+    width: 250px;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -1%;
+    color:#161722 ;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+#join button {
+    padding:  24px 64px;
+    background: black;
+    border-radius: 12px;
+    font-size: 16px;
+    color: #fff5ebe8 ;
+    margin-top: 32px;
+}
+
+
+/* --------------------join us end -------------------- */
+/* ----------------------want prat---------------------- */
+
+#want {
+    margin-top: 128px;
+    background: url('../img/Background.jpg');
+    width: 100%;
+    height: 768px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#want .around_us{
+    display: flex;
+    justify-content: center;
+
+}
+#want .around_us .cercal{
+    width: 700px;
+    height: 400px;
+    background: white;
+    margin: 128px 366px;
+     padding-left: 48px;
+         border-bottom: 12px solid #FFD2A4;
+
+
+
+    
+}
+#want .around_us .cercal h3 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 64px;
+    letter-spacing: -1%;
+    color: #0D0D0D;
+}
+#want .around_us .cercal p {
+    font-size: 16px;
+    line-height: 24px;
+    color: #0D0D0D;
+}
+#want .around_us .cercal button {
+   padding: 24px 64px;
+   border-radius: 12px;
+   border: none;
+   background:#FFD2A4 ;
+   color: black;
+}
+
+
+
+
+
+
+
+
+/* ----------------------want prat---------------------- */
+/* ----------------------- INNOVATE start------------- */
+#INNOVATE {
+    margin-top: 265px;
+}
+#INNOVATE h6 {
+    font-size: 16px;
+    color: #161722;
+    text-align: center;
+}
+#INNOVATE  h4 {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -1%;
+    color: #0D0D0D;
+    text-align: center;
+}
+#INNOVATE .item {
+    background: #FFF5EB;
+    max-width: 380px;
+    height: 367px;
+    padding: 48px 32px;
+    border-bottom: 16px solid #FFD2A4;
+
+
+}
+#INNOVATE  h2 {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -1%;
+    color: #0D0D0D;
+}
+
+
+
+/* ----------------------- INNOVATE end------------- */
+/* ------------------------footer prat ------------- */
+footer {
+    width: 100%px;
+    background-color: #161722;
+    color: #FFF5EB;
+    margin-top: 128px;
+
+}
+
+
+footer .footer-left  p {
+font-size: 12px;
+color: white;
+}
+footer .footer-link   {
+margin-top: 64px;
+width: 66px;
+}
+footer .footer-left  img {
+margin-top: 64px;}
+
+footer .footer-link h4  {
+    font-size: 16px;
+    line-height: 24px;
+
+}
+
+footer .footer-link p {
+    font-size: 12px;
+
+}
+
+.footer-wrap{
+    display: flex;
+    gap: 100px;
+    justify-content: space-between;
+}
+footer .Connect-wraper {
+    margin-top: 64px;
+}
+footer .from-wrper {
+    margin-top: 64px;
+}
+footer .from-wrper h2 {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 44px;
+    letter-spacing: -1%;
+    color: white;
+
+}
+footer .from-wrper form input  {
+   
+    background-color:black;
+    border: none;
+
+}
+
+footer .from-wrper form button  {
+   
+   padding:  24px 64px;
+    border-radius: 12px;
+    font-size: 16px;
+    margin-top: 32px;
+    background-color: #FFD2A4;
+    color: #0D0D0D;
+
+}
